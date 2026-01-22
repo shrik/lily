@@ -1,0 +1,20 @@
+{
+  "name": "lily",
+  "version": "1.0.0",
+  "description": "Personal assistant for a programmer CEO",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../desktop && npm install",
+    "backend:dev": "cd backend && npm run dev",
+    "backend:start": "cd backend && npm start",
+    "desktop:dev": "cd desktop && npm run dev",
+    "desktop:start": "cd desktop && npm start"
+  },
+  "keywords": [
+    "personal-assistant",
+    "desktop-app",
+    "backend"
+  ],
+  "author": "",
+  "license": "ISC"
+}
